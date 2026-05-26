@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LG U+ 강북점 | 방문 전 빠른 상담</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --uplus: #e6007e;
+      --uplus-dark: #b80063;
+      --kakao-yellow: #FEE500;
+      --kakao-brown: #3C1E1E;
+      --naver-green: #03C75A;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Noto Sans KR", sans-serif; }
+    .uplus-gradient {
+      background: linear-gradient(135deg, #fff 0%, #fff2fa 50%, #ffe0f0 100%);
+    }
+    .shadow-soft { box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05); }
+    .shadow-premium { box-shadow: 0 15px 35px rgba(230, 0, 126, 0.15); }
+    .img-cover { width: 100%; height: 100%; object-fit: cover; }
+    
+    /* Smooth interactive underline effect for header */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      transform: scaleX(0);
+      height: 2px;
+      bottom: -6px;
+      left: 0;
+      background-color: var(--uplus);
+      transform-origin: bottom right;
+      transition: transform 0.25s ease-out;
+    }
+    .nav-link:hover::after {
+      transform: scaleX(1);
+      transform-origin: bottom left;
+    }
+
+    /* VIP Premium Glowing & Pulsing Animation for Regular Customer Button */
+    @keyframes vip-glow {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 10px 25px -5px rgba(230, 0, 126, 0.4), 0 0 0 0 rgba(230, 0, 126, 0.3);
+      }
+      50% {
+        transform: scale(1.03);
+        box-shadow: 0 20px 35px -5px rgba(230, 0, 126, 0.6), 0 0 15px 6px rgba(230, 0, 126, 0.2);
+      }
+    }
+    .vip-button-glow {
+      animation: vip-glow 2.5s infinite ease-in-out;
+    }
+
+    @keyframes pulse-green {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.4; }
+    }
+    .pulse-dot {
+      animation: pulse-green 2s infinite ease-in-out;
+    }
+
+    @keyframes bounce-slow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    .float-bounce {
+      animation: bounce-slow 3s infinite ease-in-out;
+    }
+
+    /* Active Roadmap Step Glow */
+    .step-active {
+      border-color: var(--uplus) !important;
+      box-shadow: 0 15px 30px rgba(230, 0, 126, 0.12) !important;
+      background-color: #fff !important;
+    }
+    .step-active .step-num {
+      background-color: var(--uplus) !important;
+      color: #fff !important;
+    }
+  </style>
+</head>
+<body class="bg-gray-50/50 text-gray-900 antialiased selection:bg-pink-100 selection:text-pink-700">
+
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100/80 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
+      <!-- Logo & Live Indicator -->
+      <div class="flex items-center gap-4">
+        <a href="#top" class="flex items-center gap-1.5 font-black text-2xl tracking-tight transition hover:opacity-90">
+          <span class="text-gray-900">Simply.</span>
+          <span style="color: var(--uplus);">U+</span>
+        </a>
+        <div class="hidden sm:flex items-center gap-2 bg-emerald-50 border border-emerald-100 rounded-full px-3 py-1 text-[11px] font-bold text-emerald-600">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+          </span>
+          실시간 상담 대기중
+        </div>
+      </div>
+
+      <!-- Enhanced Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-[15px] font-bold text-gray-600">
+        <a href="#products" class="nav-link hover:text-pink-600 transition duration-150">상담업무</a>
+        <a href="#quick" class="nav-link hover:text-pink-600 transition duration-150">빠른상담</a>
+        <a href="#reviews" class="nav-link hover:text-pink-600 transition duration-150">상담후기</a>
+        <a href="#map" class="nav-link hover:text-pink-600 transition duration-150">오시는 길</a>
+      </nav>
+
+      <!-- Header Button with gradient and shadow -->
+      <div class="flex items-center gap-3">
+        <a href="tel:010-8080-9534" class="hidden sm:inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-white font-extrabold text-sm shadow-premium hover:brightness-105 transition-all duration-200" style="background: var(--uplus);">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          간편 전화상담
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Bottom Quick Navigation (Only visible on mobile) -->
+  <div class="fixed bottom-4 left-4 right-4 z-40 md:hidden grid grid-cols-2 gap-2">
+    <a href="tel:010-8080-9534" class="flex items-center justify-center gap-2 rounded-2xl py-3.5 text-center text-white font-extrabold shadow-lg hover:brightness-105 transition active:scale-[0.98]" style="background: var(--uplus);">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      전화 상담
+    </a>
+    <a href="https://open.kakao.com/o/pjl4Ljoi" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 rounded-2xl py-3.5 text-center text-[#3C1E1E] font-extrabold shadow-lg hover:brightness-105 transition active:scale-[0.98]" style="background-color: var(--kakao-yellow);">
+      <!-- Official KakaoTalk Mini SVG -->
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 3c-4.97 0-9 3.185-9 7.115 0 2.558 1.707 4.8 4.27 6.054-.188.702-.68 2.531-.777 2.9-.12.455.162.449.338.33 1.385-.924 3.208-2.22 4.02-2.784a10.28 10.28 0 0 0 1.149.065c4.97 0 9-3.185 9-7.115C21 6.185 16.97 3 12 3z"/>
+      </svg>
+      카톡 문의
+    </a>
+  </div>
+
+  <!-- Premium Floating KakaoTalk Widget (Desktop & Mobile) -->
+  <div class="fixed bottom-24 right-6 md:bottom-8 md:right-8 z-50 flex flex-col items-end gap-2 float-bounce">
+    <!-- Message Tooltip (gently prompting user) -->
+    <div class="bg-white text-gray-800 text-[11px] sm:text-xs font-bold px-3.5 py-2 rounded-2xl shadow-soft border border-pink-100 flex items-center gap-1.5 whitespace-nowrap">
+      <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 pulse-dot"></span>
+      방문 전 빠른 카톡상담 💬
+    </div>
+    <!-- Floating Circular Button -->
+    <a href="https://open.kakao.com/o/pjl4Ljoi" target="_blank" rel="noopener" class="w-14 h-14 sm:w-16 sm:h-16 rounded-full flex items-center justify-center shadow-2xl transition hover:scale-110 active:scale-95 duration-200 relative group" style="background-color: var(--kakao-yellow); color: var(--kakao-brown);">
+      <!-- Glowing Outer Circle -->
+      <span class="absolute inset-0 rounded-full bg-[#FEE500] opacity-40 animate-ping group-hover:animate-none"></span>
+      <!-- Official KakaoTalk Large SVG -->
+      <svg class="w-7 h-7 sm:w-8 sm:h-8 relative z-10" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 3c-4.97 0-9 3.185-9 7.115 0 2.558 1.707 4.8 4.27 6.054-.188.702-.68 2.531-.777 2.9-.12.455.162.449.338.33 1.385-.924 3.208-2.22 4.02-2.784a10.28 10.28 0 0 0 1.149.065c4.97 0 9-3.185 9-7.115C21 6.185 16.97 3 12 3z"/>
+      </svg>
+    </a>
+  </div>
+
+  <main id="top" class="pt-20">
+    <!-- 1. Hero / Intro Section -->
+    <section class="uplus-gradient border-b border-pink-50 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full bg-white border border-pink-200/60 px-4 py-2 text-xs sm:text-sm font-black text-pink-600 mb-6 shadow-sm">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-pink-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-pink-500"></span>
+            </span>
+            LG U+ 공식 강북점 · 방문 전 1:1 빠른 안내
+          </div>
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-black leading-tight tracking-tight text-gray-900">
+            매장 방문 전,<br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-pink-500">상담부터 빠르게</span><br />
+            받아보세요.
+          </h1>
+          <p class="mt-6 text-base sm:text-lg text-gray-600 leading-relaxed font-medium">
+            휴대폰 개통, 인터넷·TV 가입, 결합할인, 요금제 설계까지<br class="hidden md:block" />
+            기다림 없이 미리 확인할 수 있도록 정성껏 설계해 드립니다.
+          </p>
+          
+          <!-- Call To Action Button Section Upgraded with NEW Premium Copy (No strict cash amounts) -->
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a href="#products" class="rounded-2xl px-8 py-4 text-center text-white font-extrabold text-lg shadow-premium hover:brightness-105 hover:-translate-y-0.5 transition-all duration-200 flex items-center justify-center" style="background: var(--uplus);">
+              상담 상품 둘러보기
+            </a>
+            <!-- Premium High-converting VIP Regular Customer Button -->
+            <a href="https://ucrm.lguplus.co.kr/mbl/v2/rcmd/moveInfo?param=a2lzd" target="_blank" rel="noopener" class="vip-button-glow rounded-2xl px-8 py-4 text-center bg-gradient-to-r from-gray-950 via-pink-950 to-gray-950 text-white font-black text-lg border-2 border-pink-500/30 hover:-translate-y-1 transition-all duration-200 flex flex-col justify-center items-center gap-0.5 min-w-[260px]">
+              <span class="flex items-center gap-1.5 text-pink-400 text-xs font-black uppercase tracking-wider">
+                <span class="animate-bounce">🎁</span> 특별할인 15% + 케이스·필름·충전기 풀세트 증정
+              </span>
+              <span class="text-white text-base font-extrabold flex items-center gap-1">
+                우리매장 단골고객 등록하기 <span class="text-pink-400 font-black">→</span>
+              </span>
+            </a>
+          </div>
+          
+          <!-- Upgraded Info Area (Replaced flat pink circle with golden premium badge SVG) -->
+          <p class="mt-4 text-xs text-gray-500 font-semibold flex items-start gap-2 max-w-lg">
+            <svg class="w-5 h-5 text-amber-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V6a2 2 0 10-2 2h2zm0 0h4m-4 0H8m12 3v10a2 2 0 01-2 2H6a2 2 0 01-2-2V11h16z" />
+            </svg>
+            <span>단골 등록 시 특별 15% 요금 할인 설계와 더불어, 내방 시 충전기/필름/고급케이스를 100% 무상으로 즉시 장착해 드립니다.</span>
+          </p>
+        </div>
+
+        <!-- Premium Mockup Frame with Golden Emblem -->
+        <div class="bg-white rounded-[2.5rem] p-4 shadow-soft border border-pink-100/40 relative">
+          <div class="absolute -top-3 -left-3 bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-600 border border-amber-300 text-gray-950 text-xs font-black px-4 py-1.5 rounded-full shadow-lg z-10 flex items-center gap-1">
+            <span>👑</span> 강북지역 1위 최우수 매장
+          </div>
+          <div class="relative overflow-hidden rounded-[2rem] h-[340px] md:h-[450px]">
+            <img src="https://raw.githubusercontent.com/jeongkisun/kisun_0402/refs/heads/main/1.jfif" alt="LG U+ 매장 사진" class="img-cover hover:scale-105 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute left-6 right-6 bottom-6 text-white">
+              <p class="text-xs font-black tracking-widest text-pink-300 uppercase">LG Uplus Gangbuk</p>
+              <h2 class="text-2xl md:text-3.5xl font-black mt-1">방문 없이 견적부터 간편하게</h2>
+              <p class="text-xs md:text-sm text-white/80 mt-2">전화 · 카톡 · 네이버로 실시간 상담원 1:1 매칭</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Core Services Section (Moved to 2nd position) -->
+    <section id="products" class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <span class="text-xs font-black tracking-widest text-pink-600 bg-pink-50 px-4 py-1.5 rounded-full uppercase">OUR SERVICE</span>
+          <h2 class="text-3xl md:text-4.5xl font-black mt-4 text-gray-950">원하는 핵심 업무를 골라주세요</h2>
+          <p class="mt-4 text-sm sm:text-base text-gray-400 font-medium max-w-lg mx-auto">카드를 클릭하시면 유플러스의 다양한 맞춤형 상세 상품 정보와 혜택을 즉시 비교해 보실 수 있습니다.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Card 1: Mobile -->
+          <article onclick="openProductModal('mobile')" class="cursor-pointer group overflow-hidden rounded-[2.5rem] bg-white shadow-soft border border-gray-100 transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+            <div class="h-64 md:h-72 overflow-hidden relative">
+              <img src="https://raw.githubusercontent.com/jeongkisun/kisun_0402/refs/heads/main/2.jfif" alt="모바일 상담 사진" class="img-cover group-hover:scale-105 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+              <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/40 backdrop-blur-sm">
+                <span class="bg-white/90 text-pink-600 font-black px-6 py-3 rounded-full shadow-lg text-sm flex items-center gap-2">
+                  🔍 클릭하여 기기별 특가 비교하기
+                </span>
+              </div>
+              <div class="absolute right-4 top-4 bg-pink-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+                기기 목록 더보기 +
+              </div>
+            </div>
+            <div class="p-8">
+              <div class="inline-flex rounded-full bg-pink-50 px-3.5 py-1 text-xs font-black text-pink-700">📱 모바일 전문 플래닝</div>
+              <h3 class="text-2xl font-black mt-4 group-hover:text-pink-600 transition">최신 스마트폰 특가 개통</h3>
+              <p class="mt-3 text-sm text-gray-500 leading-relaxed">최신 플래그십(아이폰, 갤럭시) 단말 견적부터 요금제/결합 설계, 유심 및 eSIM 번호이동까지 가계 통신비를 확실히 줄이는 견적을 설계해 드립니다.</p>
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-gray-600 font-medium">
+                <li class="flex items-center gap-2 text-emerald-600">✔ 기기변경 / 신규가입 최고 추가 지원 혜택 제공</li>
+                <li class="flex items-center gap-2">✔ 제휴카드 할인 및 장기할부 최대 최적화 솔루션</li>
+                <li class="flex items-center gap-2">✔ 사용 데이터에 기반한 안성맞춤 맞춤형 요금 컨설팅</li>
+              </ul>
+              <button class="mt-8 flex items-center justify-center gap-2 rounded-2xl w-full py-4 text-white font-extrabold text-center hover:brightness-105 shadow-premium transition pointer-events-none" style="background: var(--uplus);">
+                기종별 특가 라인업 보기
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Internet -->
+          <article onclick="openProductModal('home')" class="cursor-pointer group overflow-hidden rounded-[2.5rem] bg-white shadow-soft border border-gray-100 transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+            <div class="h-64 md:h-72 overflow-hidden relative">
+              <img src="https://raw.githubusercontent.com/jeongkisun/kisun_0402/refs/heads/main/3.jfif" alt="인터넷 TV 상담 사진" class="img-cover group-hover:scale-105 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+              <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/40 backdrop-blur-sm">
+                <span class="bg-white/90 text-pink-600 font-black px-6 py-3 rounded-full shadow-lg text-sm flex items-center gap-2">
+                  🔍 클릭하여 홈결합 요금 비교하기
+                </span>
+              </div>
+              <div class="absolute right-4 top-4 bg-pink-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+                인터넷 상품 더보기 +
+              </div>
+            </div>
+            <div class="p-8">
+              <div class="inline-flex rounded-full bg-pink-50 px-3.5 py-1 text-xs font-black text-pink-700">🏠 홈상품 결합 컨설팅</div>
+              <h3 class="text-2xl font-black mt-4 group-hover:text-pink-600 transition">기가 인터넷 + IPTV 동시 가입</h3>
+              <p class="mt-3 text-sm text-gray-500 leading-relaxed">가족 결합 할인 폭을 전면 분석하여 최고의 혜택을 설계합니다. 신규 가입 시 제공되는 푸짐한 사은품과 추가 사은 혜택을 사전 조율하세요.</p>
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-gray-600 font-medium">
+                <li class="flex items-center gap-2 text-emerald-600">✔ 인터넷+TV 패키지 가입 시 상품권 및 역대급 사은품 혜택</li>
+                <li class="flex items-center gap-2">✔ 스마트폰 결합을 활용한 가계 인터넷 요금 0원 도전</li>
+                <li class="flex items-center gap-2">✔ 고효율 와이파이 패키지 및 셋톱박스 최신형 업그레이드</li>
+              </ul>
+              <button class="mt-8 flex items-center justify-center gap-2 rounded-2xl w-full py-4 text-white font-extrabold text-center hover:brightness-105 shadow-lg transition duration-200 pointer-events-none" style="background-color: var(--naver-green);">
+                홈 상품 결합 요금표 보기
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Quick Contact Channels Section -->
+    <section id="quick" class="py-20 bg-gray-50/50 border-t border-b border-gray-100">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="relative overflow-hidden rounded-[2.5rem] bg-gray-950 text-white shadow-soft">
+          <!-- Background glow design -->
+          <div class="absolute inset-0 opacity-25" style="background: radial-gradient(circle at 15% 15%, #e6007e 0%, transparent 40%), radial-gradient(circle at 85% 85%, #ff7ac2 0%, transparent 40%);"></div>
+          
+          <div class="relative grid lg:grid-cols-[0.8fr_1.2fr] gap-10 p-8 md:p-14">
+            <div class="flex flex-col justify-between gap-10">
+              <div>
+                <span class="inline-flex rounded-full bg-white/10 px-4 py-1.5 text-xs font-black text-pink-200 border border-white/10 tracking-widest">REALTIME INQUIRY</span>
+                <h2 class="mt-6 text-3xl md:text-4.5xl font-black leading-tight">방문 전 상담,<br />원하는 방식을 선택해 보세요</h2>
+                <p class="mt-5 text-white/70 text-sm sm:text-base leading-relaxed">
+                  바쁜 시간 매장에서 하릴없이 대기하실 필요 없이, 미리 아래 채널로 접수해 주시면 전문 직원이 최적의 견적서를 가지고 즉각 맞이합니다.
+                </p>
+              </div>
+              <div class="rounded-2xl bg-white/5 border border-white/10 p-5 backdrop-blur-sm">
+                <p class="text-xs text-white/50 font-bold tracking-wider">상담 지원 가능 목록</p>
+                <p class="mt-2.5 font-black text-base sm:text-lg text-pink-300">최신폰 특가 · 인터넷+TV 가입 결합 · 세대결합 · 기업회선 · U+ONE</p>
+              </div>
+            </div>
+
+            <!-- Enhanced Action Grid with Official Logos -->
+            <div class="grid sm:grid-cols-2 gap-4">
+              <!-- Channel 1: Call -->
+              <a href="tel:010-8080-9534" class="group rounded-3xl bg-white text-gray-950 p-6 transition duration-300 hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between h-[180px]">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-bold text-pink-600">직통 전화 개설</p>
+                    <h3 class="mt-1 text-xl font-black tracking-tight">전화 상담</h3>
+                    <p class="mt-1 text-xs text-gray-400">가장 명쾌하고 직관적인 해답</p>
+                  </div>
+                  <!-- Phone SVG -->
+                  <span class="grid h-11 w-11 place-items-center rounded-2xl bg-pink-50 text-pink-600">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.063 15.063 0 0 1-6.59-6.59l2.2-2.2a1 1 0 0 0 .25-1.02C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/></svg>
+                  </span>
+                </div>
+                <div class="text-xs font-extrabold text-gray-900 group-hover:text-pink-600 flex items-center justify-between border-t border-gray-100 pt-3">
+                  <span>010-8080-9534</span>
+                  <span>바로 걸기 →</span>
+                </div>
+              </a>
+
+              <!-- Channel 2: KakaoTalk -->
+              <a href="https://open.kakao.com/o/pjl4Ljoi" target="_blank" rel="noopener" class="group rounded-3xl bg-[#FEE500] text-[#3C1E1E] p-6 transition duration-300 hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between h-[180px]">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-extrabold text-[#3C1E1E]/70">가장 선호하는 채널</p>
+                    <h3 class="mt-1 text-xl font-black tracking-tight">카카오톡 상담</h3>
+                    <p class="mt-1 text-xs text-[#3C1E1E]/60">이미지 첨부 및 간편 메시지</p>
+                  </div>
+                  <!-- KakaoTalk SVG -->
+                  <span class="grid h-11 w-11 place-items-center rounded-2xl bg-[#3C1E1E]/10">
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 3c-4.97 0-9 3.185-9 7.115 0 2.558 1.707 4.8 4.27 6.054-.188.702-.68 2.531-.777 2.9-.12.455.162.449.338.33 1.385-.924 3.208-2.22 4.02-2.784a10.28 10.28 0 0 0 1.149.065c4.97 0 9-3.185 9-7.115C21 6.185 16.97 3 12 3z"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="text-xs font-extrabold flex items-center justify-between border-t border-[#3C1E1E]/10 pt-3">
+                  <span>카카오톡 1:1 오픈챗</span>
+                  <span>상담 시작 →</span>
+                </div>
+              </a>
+
+              <!-- Channel 3: Naver TalkTalk -->
+              <a href="https://talk.naver.com/woa2upe?frm=nmb_detail" target="_blank" rel="noopener" class="group rounded-3xl bg-[#03C75A] text-white p-6 transition duration-300 hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between h-[180px]">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-extrabold text-white/80">네이버 ID로 간편상담</p>
+                    <h3 class="mt-1 text-xl font-black tracking-tight">네이버 톡톡</h3>
+                    <p class="mt-1 text-xs text-white/70">앱 설치 없이 실시간 1:1 대화</p>
+                  </div>
+                  <!-- Naver Logo SVG -->
+                  <span class="grid h-11 w-11 place-items-center rounded-2xl bg-white text-[#03C75A]">
+                    <svg class="w-4.5 h-4.5 fill-current" viewBox="0 0 24 24">
+                      <path d="M16.2 3H21v18h-4.8l-8.4-12.3V21H3V3h4.8l8.4 12.3V3z"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="text-xs font-extrabold flex items-center justify-between border-t border-white/20 pt-3">
+                  <span>강북점 네이버톡톡</span>
+                  <span>상담 시작 →</span>
+                </div>
+              </a>
+
+              <!-- Channel 4: Customer Registration -->
+              <a href="https://ucrm.lguplus.co.kr/mbl/v2/rcmd/moveInfo?param=a2lzd" target="_blank" rel="noopener" class="group rounded-3xl bg-white text-gray-950 p-6 transition duration-300 hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between h-[180px]">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-bold text-gray-500">통신사 공식 사전접수</p>
+                    <h3 class="mt-1 text-xl font-black tracking-tight">우리매장 고객등록</h3>
+                    <p class="mt-1 text-xs text-gray-400">혜택 사전 예약 시스템</p>
+                  </div>
+                  <!-- Check/Plus SVG -->
+                  <span class="grid h-11 w-11 place-items-center rounded-2xl bg-gray-100 text-gray-800">
+                    <svg class="w-5 h-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+                  </span>
+                </div>
+                <div class="text-xs font-extrabold text-gray-900 group-hover:text-pink-600 flex items-center justify-between border-t border-gray-100 pt-3">
+                  <span>U+ 공식 주소 등록</span>
+                  <span>고객등록 바로가기 →</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Upgraded Brand Value Propositions (Fully interactive with rich Custom SVGs) -->
+    <section class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <span class="text-xs font-black tracking-widest text-pink-600 bg-pink-50 px-4 py-1.5 rounded-full uppercase">WHY GANGBUK</span>
+          <h2 class="text-3xl md:text-4.5xl font-black mt-4 text-gray-950">비교할 수 없는 강북점만의 3대 신뢰 가치</h2>
+          <p class="mt-4 text-sm sm:text-base text-gray-400 font-medium max-w-lg mx-auto">카드를 클릭하시면 상세한 매장 혜택 비교 지표와 보증 정책을 직접 상세히 확인하실 수 있습니다.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Card 1: 대기 단축 (Clickable) -->
+          <div onclick="openValueDetail('speed')" class="group rounded-[2.2rem] bg-white p-8 border border-gray-100 shadow-soft hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer relative overflow-hidden flex flex-col justify-between min-h-[350px]">
+            <div class="absolute -right-8 -bottom-8 w-32 h-32 bg-pink-50/40 rounded-full blur-2xl group-hover:bg-pink-100/50 transition-all duration-500"></div>
+            <div>
+              <!-- Custom Stopwatch & Lightning Bolt SVG -->
+              <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-pink-500 to-rose-400 text-white flex items-center justify-center shadow-lg shadow-pink-500/20 mb-6 transition-all duration-300 group-hover:scale-110">
+                <svg class="w-8 h-8 stroke-current fill-none stroke-2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 2.5h-2M12 2.5v3M13 10l-4 6h3v4l4-6h-3v-4z" />
+                </svg>
+              </div>
+              <h3 class="text-2xl font-black text-gray-900 group-hover:text-pink-600 transition duration-200">압도적인 빠른 대기 단축</h3>
+              <p class="mt-4 text-sm text-gray-500 leading-relaxed font-medium">방문 전 상담 내용을 전용 포털과 연동하여, 대기 번호표 발행 없이 내방 시 즉각 프리패스로 처리해 드립니다.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-gray-50 flex items-center justify-between text-xs font-bold text-gray-400 group-hover:text-pink-600 transition duration-200">
+              <span>⏱ 일반 대기 40분 → 단 5분 단축</span>
+              <span class="flex items-center gap-1">상세 보기 <svg class="w-3 h-3 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+
+          <!-- Card 2: 1:1 맞춤형 혜택 (Clickable) -->
+          <div onclick="openValueDetail('benefit')" class="group rounded-[2.2rem] bg-white p-8 border border-gray-100 shadow-soft hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer relative overflow-hidden flex flex-col justify-between min-h-[350px]">
+            <div class="absolute -right-8 -bottom-8 w-32 h-32 bg-amber-50/40 rounded-full blur-2xl group-hover:bg-amber-100/50 transition-all duration-500"></div>
+            <div>
+              <!-- Custom Magnifier & Shield Target SVG -->
+              <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-amber-500 to-yellow-400 text-white flex items-center justify-center shadow-lg shadow-amber-500/20 mb-6 transition-all duration-300 group-hover:scale-110">
+                <svg class="w-8 h-8 stroke-current fill-none stroke-2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <h3 class="text-2xl font-black text-gray-900 group-hover:text-amber-600 transition duration-200">1:1 맞춤형 혜택 정밀제안</h3>
+              <p class="mt-4 text-sm text-gray-500 leading-relaxed font-medium">제휴카드 할인율 극대화 설계, 숨어있던 가족 결합 및 장기할부 정밀 조정으로 월 통신 지출 요금을 확실히 절감합니다.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-gray-50 flex items-center justify-between text-xs font-bold text-gray-400 group-hover:text-amber-600 transition duration-200">
+              <span>💳 숨은 결합 및 더블 할인 전면 적용</span>
+              <span class="flex items-center gap-1">상세 보기 <svg class="w-3 h-3 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+
+          <!-- Card 3: 평생 케어 (Clickable) -->
+          <div onclick="openValueDetail('care')" class="group rounded-[2.2rem] bg-white p-8 border border-gray-100 shadow-soft hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer relative overflow-hidden flex flex-col justify-between min-h-[350px]">
+            <div class="absolute -right-8 -bottom-8 w-32 h-32 bg-sky-50/40 rounded-full blur-2xl group-hover:bg-sky-100/50 transition-all duration-500"></div>
+            <div>
+              <!-- Custom Double Hearts & Ribbon SVG -->
+              <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-sky-500 to-indigo-400 text-white flex items-center justify-center shadow-lg shadow-sky-500/20 mb-6 transition-all duration-300 group-hover:scale-110">
+                <svg class="w-8 h-8 stroke-current fill-none stroke-2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+              <h3 class="text-2xl font-black text-gray-900 group-hover:text-sky-600 transition duration-200">신뢰 중심의 평생 케어</h3>
+              <p class="mt-4 text-sm text-gray-500 leading-relaxed font-medium">개통 직후 관계가 끝나지 않습니다. 기기 반납 주기, 결합 가입 연장 갱신, 약정 만료 시점 맞춤 알림까지 평생의 통신 파트너로 함께합니다.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-gray-50 flex items-center justify-between text-xs font-bold text-gray-400 group-hover:text-sky-600 transition duration-200">
+              <span>🎁 소모품 무상 제공 및 밀착 단골 보증</span>
+              <span class="flex items-center gap-1">상세 보기 <svg class="w-3 h-3 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Highly Interactive & Premium Consulting Flow Roadmap (Completely Redesigned) -->
+    <section class="py-20 bg-gray-50/50 border-t border-b border-gray-100">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <span class="text-xs font-black tracking-widest text-pink-600 bg-pink-50 px-4 py-1.5 rounded-full uppercase">SMART PROCESS</span>
+          <h2 class="text-3xl md:text-4.5xl font-black mt-4 text-gray-950">대기 제로 방문을 만드는 4단계 스마트 여정</h2>
+          <p class="mt-4 text-sm sm:text-base text-gray-400 font-medium max-w-lg mx-auto">각 단계를 클릭하시면 필요한 준비물과 스마트 가이드 꿀팁을 즉각 파악하실 수 있습니다.</p>
+        </div>
+        
+        <!-- Interactive Step Selector Grid -->
+        <div class="relative grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+          <!-- Connection Line for Desktop -->
+          <div class="absolute top-[48px] left-[10%] right-[10%] h-[3px] bg-gradient-to-r from-pink-200 via-gray-200 to-pink-200 hidden md:block z-0"></div>
+          
+          <!-- Step 1 Card -->
+          <div onclick="selectJourneyStep(1)" id="jStep-1" class="step-active cursor-pointer relative z-10 p-5 rounded-[2rem] bg-white/75 border-2 border-gray-100 shadow-sm transition-all duration-300 hover:scale-[1.03] hover:shadow-lg flex flex-col items-center text-center">
+            <div class="step-num w-10 h-10 rounded-full bg-gray-100 text-gray-500 flex items-center justify-center font-black text-sm transition-colors duration-300">01</div>
+            <!-- Custom SVG for step 1: Smartphone chat connection -->
+            <div class="w-14 h-14 rounded-2xl bg-pink-50 text-pink-600 flex items-center justify-center mt-4">
+              <svg class="w-7 h-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h4m-4 4h6" />
+              </svg>
+            </div>
+            <h4 class="mt-4 font-extrabold text-gray-900 text-base">상담 채널 접수</h4>
+            <p class="mt-2 text-xs text-gray-400 font-medium hidden md:block">전화/카톡/네이버 톡톡 접수</p>
+          </div>
+
+          <!-- Step 2 Card -->
+          <div onclick="selectJourneyStep(2)" id="jStep-2" class="cursor-pointer relative z-10 p-5 rounded-[2rem] bg-white/75 border-2 border-gray-100 shadow-sm transition-all duration-300 hover:scale-[1.03] hover:shadow-lg flex flex-col items-center text-center">
+            <div class="step-num w-10 h-10 rounded-full bg-gray-100 text-gray-500 flex items-center justify-center font-black text-sm transition-colors duration-300">02</div>
+            <!-- Custom SVG for step 2: Checklist & analysis -->
+            <div class="w-14 h-14 rounded-2xl bg-pink-50 text-pink-600 flex items-center justify-center mt-4">
+              <svg class="w-7 h-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
+              </svg>
+            </div>
+            <h4 class="mt-4 font-extrabold text-gray-900 text-base">1:1 사전 맞춤설계</h4>
+            <p class="mt-2 text-xs text-gray-400 font-medium hidden md:block">기기 선별 및 요금 정밀 진단</p>
+          </div>
+
+          <!-- Step 3 Card -->
+          <div onclick="selectJourneyStep(3)" id="jStep-3" class="cursor-pointer relative z-10 p-5 rounded-[2rem] bg-white/75 border-2 border-gray-100 shadow-sm transition-all duration-300 hover:scale-[1.03] hover:shadow-lg flex flex-col items-center text-center">
+            <div class="step-num w-10 h-10 rounded-full bg-gray-100 text-gray-500 flex items-center justify-center font-black text-sm transition-colors duration-300">03</div>
+            <!-- Custom SVG for step 3: Secure reserve/ticket -->
+            <div class="w-14 h-14 rounded-2xl bg-pink-50 text-pink-600 flex items-center justify-center mt-4">
+              <svg class="w-7 h-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z" />
+              </svg>
+            </div>
+            <h4 class="mt-4 font-extrabold text-gray-900 text-base">매장 방문시간 예약</h4>
+            <p class="mt-2 text-xs text-gray-400 font-medium hidden md:block">대기 없는 VIP 방문 슬롯 확보</p>
+          </div>
+
+          <!-- Step 4 Card -->
+          <div onclick="selectJourneyStep(4)" id="jStep-4" class="cursor-pointer relative z-10 p-5 rounded-[2rem] bg-white/75 border-2 border-gray-100 shadow-sm transition-all duration-300 hover:scale-[1.03] hover:shadow-lg flex flex-col items-center text-center">
+            <div class="step-num w-10 h-10 rounded-full bg-gray-100 text-gray-500 flex items-center justify-center font-black text-sm transition-colors duration-300">04</div>
+            <!-- Custom SVG for step 4: Direct Pickup/Gift -->
+            <div class="w-14 h-14 rounded-2xl bg-pink-50 text-pink-600 flex items-center justify-center mt-4">
+              <svg class="w-7 h-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              </svg>
+            </div>
+            <h4 class="mt-4 font-extrabold text-gray-900 text-base">내방 프리패스 개통</h4>
+            <p class="mt-2 text-xs text-gray-400 font-medium hidden md:block">5분 컷 서명 개통 & 사은품 수령</p>
+          </div>
+        </div>
+
+        <!-- Dynamic Content Panel based on Active Step -->
+        <div class="mt-12 bg-white rounded-[2.5rem] border border-pink-100/40 p-6 md:p-10 shadow-soft transition-all duration-300">
+          <div id="jContent-1" class="journey-panel space-y-6">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-gray-50 pb-6">
+              <div>
+                <span class="text-xs font-black text-pink-600 uppercase tracking-widest">STEP 01. CONSULTING START</span>
+                <h3 class="text-2.5xl font-black text-gray-900 mt-1">부담 없는 24시간 실시간 채널 접수</h3>
+                <p class="text-sm text-gray-500 mt-2 font-medium">유선 전화 상담, 실시간 카톡 타자 대화, 로그인 필요 없는 네이버 톡톡 중 본인에게 가장 익숙한 소통 채널을 편하게 눌러주세요.</p>
+              </div>
+              <div class="bg-pink-50 text-pink-700 rounded-2xl px-5 py-3.5 shrink-0 flex items-center gap-2 font-extrabold text-sm border border-pink-100/50">
+                <span>⏱ 평균 접수 반응 속도:</span> <span class="text-pink-600 text-base font-black">2분 이내 즉시배정</span>
+              </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6 pt-2">
+              <div class="bg-gray-50 rounded-2xl p-5 border border-gray-100/70">
+                <span class="text-xs font-extrabold text-gray-400">💡 상담 접수 추천 멘트 예시</span>
+                <p class="mt-3 text-sm text-gray-700 font-medium leading-relaxed">
+                  "안녕하세요! 아이폰 16 프로 256GB 번호이동 기기값이랑, 저희 가족 결합할인 승계가 얼마나 적용될지 대략 비교해 주실 수 있나요?"
+                </p>
+              </div>
+              <div class="bg-pink-50/30 rounded-2xl p-5 border border-pink-100/40">
+                <span class="text-xs font-extrabold text-pink-600 flex items-center gap-1">🎁 1단계 접수 전용 즉시 보장 혜택</span>
+                <p class="mt-3 text-xs sm:text-sm text-gray-600 font-semibold leading-relaxed">
+                  채널 접수만 완료하셔도, 당일 매장 방문 시 수량이 부족할 수 있는 인기 희귀 색상 단말기를 우선 임시 확보해 드립니다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div id="jContent-2" class="journey-panel hidden space-y-6">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-gray-50 pb-6">
+              <div>
+                <span class="text-xs font-black text-pink-600 uppercase tracking-widest">STEP 02. DETAILED PLANNING</span>
+                <h3 class="text-2.5xl font-black text-gray-900 mt-1">1:1 전담 컨설턴트 혜택 정밀 조율</h3>
+                <p class="text-sm text-gray-500 mt-2 font-medium">단순 단말기 추천에 그치지 않고, 3개월간 사용 데이터 패턴 전수조사 및 숨겨진 장기 결합 가능 여부를 조율하여 맞춤 15% 가설계를 도출합니다.</p>
+              </div>
+              <div class="bg-pink-50 text-pink-700 rounded-2xl px-5 py-3.5 shrink-0 flex items-center gap-2 font-extrabold text-sm border border-pink-100/50">
+                <span>📊 분석 정밀도:</span> <span class="text-pink-600 text-base font-black">가계 통신비 15% 이상 인하</span>
+              </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6 pt-2">
+              <div class="bg-gray-50 rounded-2xl p-5 border border-gray-100/70">
+                <span class="text-xs font-extrabold text-gray-400">⚡ 실시간 맞춤 분석 필수 요소</span>
+                <div class="mt-3 space-y-2 text-xs sm:text-sm text-gray-700 font-semibold">
+                  <div class="flex justify-between border-b border-gray-100 pb-1"><span>- 가족 통신 3사 가입 결합 가능 회선 전수 확인</span> <span>가계 누적 할인 극대화</span></div>
+                  <div class="flex justify-between border-b border-gray-100 pb-1"><span>- 제휴카드 월 실적 구간 최대 청구할인 가이드</span> <span>월 최대 2.5만원 추가 절감</span></div>
+                </div>
+              </div>
+              <div class="bg-pink-50/30 rounded-2xl p-5 border border-pink-100/40">
+                <span class="text-xs font-extrabold text-pink-600 flex items-center gap-1">📋 전담 설계 피드백 안내</span>
+                <p class="mt-3 text-xs sm:text-sm text-gray-600 font-semibold leading-relaxed">
+                  산출된 실납부금 정밀 비교 내역은 전화 통화뿐만 아니라 카톡이나 네이버 톡톡으로 보기 쉬운 요약 이미지 파일로 즉시 선발송해 드립니다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div id="jContent-3" class="journey-panel hidden space-y-6">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-gray-50 pb-6">
+              <div>
+                <span class="text-xs font-black text-pink-600 uppercase tracking-widest">STEP 03. PRE-PASS CONFIRM</span>
+                <h3 class="text-2.5xl font-black text-gray-900 mt-1">대기 없는 프리패스 방문예약 확정</h3>
+                <p class="text-sm text-gray-500 mt-2 font-medium">안내해 드린 가설계 견적이 만족스러우시다면 고객님이 직접 매장에 방문하실 날짜와 가장 편안한 골든 아워 시간 슬롯을 찜하여 확정합니다.</p>
+              </div>
+              <div class="bg-pink-50 text-pink-700 rounded-2xl px-5 py-3.5 shrink-0 flex items-center gap-2 font-extrabold text-sm border border-pink-100/50">
+                <span>⏱ 내방 예약제 이점:</span> <span class="text-pink-600 text-base font-black">매장 대기 시간 0분 확약</span>
+              </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6 pt-2">
+              <div class="bg-gray-50 rounded-2xl p-5 border border-gray-100/70">
+                <span class="text-xs font-extrabold text-gray-400">📌 매장 내방 시 필수 지참 서류 안내</span>
+                <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                  <li class="flex items-center gap-1.5 text-pink-600">✔ [본인 개통] 본인 명의 신분증 실물 (주민등록증 / 운전면허증)</li>
+                  <li class="flex items-center gap-1.5">✔ [가족 대리 개통] 대리인 신분증, 가족관계증명서(3개월 이내 발급)</li>
+                  <li class="flex items-center gap-1.5 text-gray-400">✔ 신분증 분실 시 임시 신분증(주민등록증 발급 신청 확인서)도 100% 가능</li>
+                </ul>
+              </div>
+              <div class="bg-pink-50/30 rounded-2xl p-5 border border-pink-100/40">
+                <span class="text-xs font-extrabold text-pink-600 flex items-center gap-1">🍯 매장 오기 전 소소한 꿀팁</span>
+                <p class="mt-3 text-xs sm:text-sm text-gray-600 font-semibold leading-relaxed">
+                  현재 사용하시던 스마트폰의 사진, 주소록, 카카오톡 백업 데이터를 완벽하게 안전 보관해 드리는 복원 백업 툴셋을 미리 다운받아 오시면 이동 속도가 3배 빨라집니다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div id="jContent-4" class="journey-panel hidden space-y-6">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-gray-50 pb-6">
+              <div>
+                <span class="text-xs font-black text-pink-600 uppercase tracking-widest">STEP 04. EASY PICKUP</span>
+                <h3 class="text-2xl sm:text-2.5xl font-black text-gray-900 mt-1">대기 없는 5분 서명 개통 & 웰컴 패키지 수령</h3>
+                <p class="text-sm text-gray-500 mt-2 font-medium">지정한 시간에 방문하시어 미리 확보되어 있던 청정 실물 단말기 상태를 검수하고, 이미 전산 준비가 끝난 모니터에 자필 서명만 하면 프리패스로 즉각 개통됩니다.</p>
+              </div>
+              <div class="bg-pink-50 text-pink-700 rounded-2xl px-5 py-3.5 shrink-0 flex items-center gap-2 font-extrabold text-sm border border-pink-100/50">
+                <span>🎁 최종 단골 리워드:</span> <span class="text-pink-600 text-base font-black">무상 소모품 풀세트 지급</span>
+              </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6 pt-2">
+              <div class="bg-gray-50 rounded-2xl p-5 border border-gray-100/70">
+                <span class="text-xs font-extrabold text-gray-400">🛡 현장 즉각 적용 케어 보증 서비스</span>
+                <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                  <li class="flex items-center gap-1.5">✔ 현장 멸균 포장을 뜯고 즉석에서 초정밀 먼지 없는 방탄 필름 무료 장착</li>
+                  <li class="flex items-center gap-1.5 text-emerald-600">✔ 충격 방지 실리콘/밀리터리 전용 하드 범퍼 케이스 즉시 증정</li>
+                  <li class="flex items-center gap-1.5">✔ 가정에서 즉시 고속 충전 가능한 안전 인증 고속 충전기 어댑터 동시 증정</li>
+                </ul>
+              </div>
+              <div class="bg-pink-50/30 rounded-2xl p-5 border border-pink-100/40">
+                <span class="text-xs font-extrabold text-pink-600 flex items-center gap-1">👑 단골고객 평생보장 프로그램 갱신</span>
+                <p class="mt-3 text-xs sm:text-sm text-gray-600 font-semibold leading-relaxed">
+                  개통 즉시 단골 고객 관리 전산 데이터베이스망에 영구 등재되어 추후 단말 파손, 보증 수리 연장, 요금제 상하향 정밀 컨설팅을 평생 무상으로 매달 수시 체크해 드립니다.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Customer Reviews Section -->
+    <section id="reviews" class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+          <span class="text-xs font-black tracking-widest text-pink-600 bg-pink-50 px-4 py-1.5 rounded-full uppercase">REAL REVIEWS</span>
+          <h2 class="text-3xl md:text-4.5xl font-black mt-4 text-gray-950">방문 전 상담을 이용하신 고객님들의 찐후기</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="rounded-3xl bg-gray-50/70 p-8 border border-gray-100 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-yellow-400">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <p class="mt-4 text-gray-700 font-medium leading-relaxed">"복잡하기 짝이 없던 시골 부모님 요금제랑 결합 할인 내역을 카카오톡 대화방에서 스크린샷만 보냈는데도 바로 계산해서 최적안을 내주셔서 감동했습니다."</p>
+            </div>
+            <p class="mt-6 text-xs text-gray-400 font-extrabold tracking-wide">— 서울 강북구 최*수 고객님</p>
+          </div>
+          
+          <div class="rounded-3xl bg-gray-50/70 p-8 border border-gray-100 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-yellow-400">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <p class="mt-4 text-gray-700 font-medium leading-relaxed">"퇴근하고 상담 받으려니 문 닫는 시간이 빠듯했는데 네이버 톡톡으로 미리 서류작업이랑 견적 조율 끝마쳐서 방문 후 개통까지 단 5분밖에 안 걸렸습니다."</p>
+            </div>
+            <p class="mt-6 text-xs text-gray-400 font-extrabold tracking-wide">— 경기 파주시 김*환 고객님</p>
+          </div>
+
+          <div class="rounded-3xl bg-gray-50/70 p-8 border border-gray-100 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-yellow-400">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <p class="mt-4 text-gray-700 font-medium leading-relaxed">"인터넷 가입 지원금 다른 매장이랑 진짜 머리 싸매며 비교했는데 여기가 결합 할인율을 기가 막히게 산정해 주셔서 달달이 나가는 돈이 가장 저렴했습니다."</p>
+            </div>
+            <p class="mt-6 text-xs text-gray-400 font-extrabold tracking-wide">— 서울 도봉구 정*진 고객님</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Map & Location Section -->
+    <section id="map" class="py-20 bg-gray-50/50 border-t border-b border-gray-100">
+      <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-xs font-black tracking-widest text-pink-600 bg-pink-50 px-4 py-1.5 rounded-full uppercase">LOCATION</span>
+          <h2 class="text-3xl md:text-4.5xl font-black mt-4 text-gray-950">LG U+ 강북점 찾아오시는 길</h2>
+          
+          <div class="mt-8 space-y-4 text-sm sm:text-base text-gray-700 font-medium">
+            <p class="flex items-center gap-3">
+              <strong class="w-24 text-gray-400 font-bold block shrink-0">대표 전화</strong>
+              <a href="tel:010-8080-9534" class="text-pink-600 font-extrabold hover:underline">010-8080-9534</a>
+            </p>
+            <p class="flex items-start gap-3">
+              <strong class="w-24 text-gray-400 font-bold block shrink-0">매장 주소</strong>
+              <span class="text-gray-800">경기도 파주시 미래로 535</span>
+            </p>
+            <p class="flex items-start gap-3">
+              <strong class="w-24 text-gray-400 font-bold block shrink-0">운영 업무</strong>
+              <span class="text-gray-800">휴대폰 특가 개통 / 기가 인터넷 및 TV 상품 결합 / 법인 회선 구축 / 요금 정밀 진단</span>
+            </p>
+          </div>
+          
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="tel:010-8080-9534" class="rounded-2xl px-6 py-3.5 text-center text-white font-extrabold flex items-center justify-center gap-2 hover:brightness-105 transition" style="background: var(--uplus);">
+              전화 걸기
+            </a>
+            <a href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8C%8C%EC%A3%BC%EC%8B%9C%20%EB%AF%B8%EB%9E%98%EB%A1%9C%20535" target="_blank" rel="noopener" class="rounded-2xl px-6 py-3.5 text-center bg-[#03C75A] text-white font-extrabold flex items-center justify-center gap-2 hover:brightness-105 transition">
+              네이버 지도 보기
+            </a>
+            <a href="https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8C%8C%EC%A3%BC%EC%8B%9C%20%EB%AF%B8%EB%9E%98%EB%A1%9C%20535" target="_blank" rel="noopener" class="rounded-2xl px-6 py-3.5 text-center bg-[#FEE500] text-gray-950 font-extrabold flex items-center justify-center gap-2 hover:brightness-105 transition">
+              카카오 맵 보기
+            </a>
+          </div>
+        </div>
+        
+        <!-- Location Image Frame (Updated to new map path image with safe error-handling fallback) -->
+        <div class="overflow-hidden rounded-[2.5rem] bg-white border border-gray-200/60 shadow-soft">
+          <img src="https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEwMTJfMjUx%2FMDAxNjk3MTIxMTgzODc0.Um79U0owl9kSacqf8ZeVu5TbKswyCC0qSgjhOaEh8N4g.IHg0oRjt8BoC7ly7ofclGCq69keKptPCFOxpZM7Zg3Ag.PNG.lazyhysong%2FIMG_4623.PNG&type=a340" 
+               alt="LG U+ 강북점 찾아오시는 길 약도" 
+               class="w-full h-[360px] object-cover hover:scale-[1.02] transition duration-500"
+               onerror="this.onerror=null; this.src='https://raw.githubusercontent.com/jeongkisun/kisun_0402/refs/heads/main/1.jfif';" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="bg-gray-950 text-white py-16 mb-20 md:mb-0">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8 pb-10 border-b border-gray-800">
+        <div>
+          <p class="text-3xl font-black">Simply. <span style="color: var(--uplus);">U+</span></p>
+          <p class="mt-2.5 text-gray-400 font-medium text-sm">LG U+ 강북점 공식 1:1 사전 온라인 대기 예약 센터</p>
+        </div>
+        <div class="text-sm text-gray-400 md:text-right font-medium space-y-1">
+          <p>전화번호 : 010-8080-9534 (상담 전용 직통전화)</p>
+          <p>매장 주소 : 경기도 파주시 미래로 535</p>
+        </div>
+      </div>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 font-semibold">
+        <p>© LG U+ 강북점. All rights reserved. 본 페이지는 방문 전 사전 상담 신청 편의를 돕는 간편 가이드 페이지입니다.</p>
+        <p class="text-pink-600">실시간 상담원 항시 대기</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 1. Mobile Product Explorer Modal -->
+  <div id="mobileModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-all duration-300">
+    <div class="bg-white rounded-[2rem] shadow-2xl max-w-4xl w-full overflow-hidden max-h-[90vh] flex flex-col transform scale-95 opacity-0 transition-all duration-300" id="mobileModalContainer">
+      <!-- Modal Header -->
+      <div class="p-6 border-b border-gray-100 flex items-center justify-between bg-gray-50">
+        <div>
+          <span class="text-pink-600 font-black text-xs tracking-wider uppercase">LG U+ POPULAR SMARTPHONE</span>
+          <h3 class="text-2xl font-black text-gray-900 mt-0.5">유플러스 인기 최신폰 스펙 & 특가</h3>
+        </div>
+        <button onclick="closeProductModal('mobile')" class="w-10 h-10 rounded-full bg-gray-200 hover:bg-gray-300 text-gray-700 font-bold flex items-center justify-center text-xl transition">&times;</button>
+      </div>
+
+      <!-- Modal Body (Two-Column Layout) -->
+      <div class="flex-1 overflow-y-auto p-6 grid md:grid-cols-[250px_1fr] gap-6">
+        <!-- Sidebar Navigation -->
+        <div class="space-y-2 border-r border-gray-100 pr-0 md:pr-4">
+          <p class="text-xs font-bold text-gray-400 px-3 uppercase tracking-wider mb-2">기종을 선택하세요</p>
+          <button onclick="switchProduct('mobile', 's26')" id="btn-mobile-s26" class="w-full text-left px-4 py-3 rounded-2xl font-black text-sm transition-all bg-pink-50 text-pink-600 border border-pink-100">
+            Galaxy S26 Ultra 🔥
+          </button>
+          <button onclick="switchProduct('mobile', 'iphone')" id="btn-mobile-iphone" class="w-full text-left px-4 py-3 rounded-2xl font-bold text-sm text-gray-600 hover:bg-gray-50 transition-all">
+            iPhone 16 Pro 🍎
+          </button>
+          <button onclick="switchProduct('mobile', 'flip')" id="btn-mobile-flip" class="w-full text-left px-4 py-3 rounded-2xl font-bold text-sm text-gray-600 hover:bg-gray-50 transition-all">
+            Galaxy Z Flip 6 📐
+          </button>
+          <button onclick="switchProduct('mobile', 'budget')" id="btn-mobile-budget" class="w-full text-left px-4 py-3 rounded-2xl font-bold text-sm text-gray-600 hover:bg-gray-50 transition-all">
+            가성비 키즈/효도폰 👶👵
+          </button>
+        </div>
+
+        <!-- Detail Content Panes -->
+        <div class="space-y-6">
+          <!-- Galaxy S26 Detail -->
+          <div id="pane-mobile-s26" class="product-pane space-y-6">
+            <div class="grid sm:grid-cols-[150px_1fr] gap-4 items-center">
+              <div class="h-36 bg-gray-50 rounded-2xl p-2 flex items-center justify-center">
+                <img src="https://placehold.co/150x150/fdf2f8/e6007e?text=S26+Ultra" alt="Galaxy S26 Ultra" class="h-full object-contain rounded-xl" onerror="this.src='https://placehold.co/150x150?text=S26+Ultra'" />
+              </div>
+              <div>
+                <span class="bg-pink-100 text-pink-700 text-xs font-black px-2.5 py-1 rounded-full">2026 플래그십 최고 스펙</span>
+                <h4 class="text-2xl font-black mt-2 text-gray-900">삼성 Galaxy S26 Ultra</h4>
+                <p class="text-xs text-gray-400 mt-1">인공지능 실시간 온디바이스 AI 비서 탑재 · 2억 화소 카메라</p>
+              </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+              <p class="text-xs font-bold text-gray-400">강북점 특별 한정 혜택</p>
+              <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                <li class="text-pink-600">✨ 기기변경 단독 추가 특별 할인 지원</li>
+                <li>🎁 고속 무선 충전기 및 액정 파손 안심 보증 사은품 증정</li>
+                <li>💳 U+ 제휴 현대/KB국민카드 전월 실적 이용시 최대 월 2.5만원 추가 할인</li>
+              </ul>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-pink-50/50 rounded-2xl p-4 border border-pink-100/40 text-center">
+                <span class="text-xs font-bold text-gray-500">기존 출고 가격</span>
+                <p class="text-sm line-through text-gray-400 font-bold">월 74,300원</p>
+              </div>
+              <div class="bg-pink-50 rounded-2xl p-4 border border-pink-100 text-center">
+                <span class="text-xs font-black text-pink-600">강북점 결합 특가</span>
+                <p class="text-xl font-black text-pink-700">월 3만원대~</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- iPhone Detail -->
+          <div id="pane-mobile-iphone" class="product-pane hidden space-y-6">
+            <div class="grid sm:grid-cols-[150px_1fr] gap-4 items-center">
+              <div class="h-36 bg-gray-50 rounded-2xl p-2 flex items-center justify-center">
+                <img src="https://placehold.co/150x150/f5f5f7/1d1d1f?text=iPhone+16+Pro" alt="iPhone 16 Pro" class="h-full object-contain rounded-xl" onerror="this.src='https://placehold.co/150x150?text=iPhone16'" />
+              </div>
+              <div>
+                <span class="bg-gray-900 text-white text-xs font-black px-2.5 py-1 rounded-full">애플 정품</span>
+                <h4 class="text-2xl font-black mt-2 text-gray-900">Apple iPhone 16 Pro</h4>
+                <p class="text-xs text-gray-400 mt-1">티타늄 합금 바디 · 고해상도 시네마틱 촬영 지원</p>
+              </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+              <p class="text-xs font-bold text-gray-400">애플 매니아를 위한 추가 결합 솔루션</p>
+              <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                <li class="text-pink-600">✨ 번호 이동시 공시지원금 역대급 상향 적용</li>
+                <li>🎁 투명 맥세이프 케이스 및 고화질 강화유리 무상 밀착 부착</li>
+                <li>🎧 아이패드/애플워치 동시 결합시 스마트기기 회선 요금 최대 100% 무료</li>
+              </ul>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-center">
+                <span class="text-xs font-bold text-gray-500">정상 할부금</span>
+                <p class="text-sm line-through text-gray-400 font-bold">월 68,900원</p>
+              </div>
+              <div class="bg-pink-50 rounded-2xl p-4 border border-pink-100 text-center">
+                <span class="text-xs font-black text-pink-600">최종 혜택 적용가</span>
+                <p class="text-xl font-black text-pink-700">월 2.9만원대~</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Galaxy Z Flip Detail -->
+          <div id="pane-mobile-flip" class="product-pane hidden space-y-6">
+            <div class="grid sm:grid-cols-[150px_1fr] gap-4 items-center">
+              <div class="h-36 bg-gray-50 rounded-2xl p-2 flex items-center justify-center">
+                <img src="https://placehold.co/150x150/f0fdf4/15803d?text=Galaxy+Flip6" alt="Z Flip 6" class="h-full object-contain rounded-xl" onerror="this.src='https://placehold.co/150x150?text=ZFlip6'" />
+              </div>
+              <div>
+                <span class="bg-emerald-100 text-emerald-800 text-xs font-black px-2.5 py-1 rounded-full">트렌디 폴더블</span>
+                <h4 class="text-2xl font-black mt-2 text-gray-900">Galaxy Z Flip 6</h4>
+                <p class="text-xs text-gray-400 mt-1">플렉스 윈도우 커버 디스플레이 · 감각적인 파스텔 톤 컬러</p>
+              </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+              <p class="text-xs font-bold text-gray-400">유플러스 단독 컬러 & 역대급 지원 혜택</p>
+              <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                <li class="text-pink-600">✨ 공시지원 할인 최대 + 추가 특별 매장 지원금</li>
+                <li>🎁 갤럭시 버즈2 무상 증정 혹은 스마트 싱글 허브 선택 사은품</li>
+                <li>🛡 삼성케어플러스 파손보험 기본 제공 혜택 프로그램</li>
+              </ul>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-center">
+                <span class="text-xs font-bold text-gray-500">일반 설계가</span>
+                <p class="text-sm line-through text-gray-400 font-bold">월 58,000원</p>
+              </div>
+              <div class="bg-pink-50 rounded-2xl p-4 border border-pink-100 text-center">
+                <span class="text-xs font-black text-pink-600">초저가 설계 적용</span>
+                <p class="text-xl font-black text-pink-700">월 1.5만원대~</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Budget Detail -->
+          <div id="pane-mobile-budget" class="product-pane hidden space-y-6">
+            <div class="grid sm:grid-cols-[150px_1fr] gap-4 items-center">
+              <div class="h-36 bg-gray-50 rounded-2xl p-2 flex items-center justify-center">
+                <img src="https://placehold.co/150x150/fef9c3/a16207?text=Kids/Silver" alt="Kids/Parents Phone" class="h-full object-contain rounded-xl" onerror="this.src='https://placehold.co/150x150?text=KidsPhone'" />
+              </div>
+              <div>
+                <span class="bg-yellow-100 text-yellow-800 text-xs font-black px-2.5 py-1 rounded-full">실속형 공짜폰 라인</span>
+                <h4 class="text-2xl font-black mt-2 text-gray-900">U+ 춘식이2 키즈폰 / 갤럭시 A15</h4>
+                <p class="text-xs text-gray-400 mt-1">자녀 안심 위치 추적 어플 기본 탑재 · 실속파 부모님 최고의 효도선물</p>
+              </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+              <p class="text-xs font-bold text-gray-400">만 12세 이하 / 만 65세 이상 전용 혜택</p>
+              <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                <li class="text-pink-600">✨ 기기값 완전 무료 0원 개통 보장</li>
+                <li>🎁 자녀 캐릭터 보조가방 / 부모님 안심 돋보기 기능 정밀 설정 무상 지원</li>
+                <li>👪 참 쉬운 가족 결합 이용시 자녀/부모님 통신비 추가 5.5천원 즉시 할인</li>
+              </ul>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-center">
+                <span class="text-xs font-bold text-gray-500">기기 할부원금</span>
+                <p class="text-sm line-through text-gray-400 font-bold">198,000원</p>
+              </div>
+              <div class="bg-emerald-50 rounded-2xl p-4 border border-emerald-100 text-center">
+                <span class="text-xs font-black text-emerald-600">단독 특별 혜택가</span>
+                <p class="text-xl font-black text-emerald-700">기기값 0원 (공짜)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="p-6 border-t border-gray-100 bg-gray-50 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-gray-500 font-medium">※ 본 혜택가는 강북점 전용 프로모션 및 통신사 결합 적용 기준입니다.</p>
+        <div class="flex gap-2 w-full sm:w-auto">
+          <a href="https://open.kakao.com/o/pjl4Ljoi" target="_blank" class="flex-1 sm:flex-none px-6 py-3 rounded-2xl text-center text-sm font-extrabold bg-[#FEE500] text-[#3C1E1E] shadow-sm hover:brightness-105 transition">이 기종 카톡상담하기</a>
+          <a href="tel:010-8080-9534" class="flex-1 sm:flex-none px-6 py-3 rounded-2xl text-center text-sm font-extrabold text-white shadow-premium hover:brightness-105 transition" style="background: var(--uplus);">즉시 전화예약</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Home Product (Internet/IPTV) Explorer Modal -->
+  <div id="homeModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-all duration-300">
+    <div class="bg-white rounded-[2rem] shadow-2xl max-w-4xl w-full overflow-hidden max-h-[90vh] flex flex-col transform scale-95 opacity-0 transition-all duration-300" id="homeModalContainer">
+      <!-- Modal Header -->
+      <div class="p-6 border-b border-gray-100 flex items-center justify-between bg-gray-50">
+        <div>
+          <span class="text-pink-600 font-black text-xs tracking-wider uppercase">LG U+ HOME PREMIUM PACKAGES</span>
+          <h3 class="text-2xl font-black text-gray-900 mt-0.5">인터넷 + IPTV 가속 결합 패키지 요금표</h3>
+        </div>
+        <button onclick="closeProductModal('home')" class="w-10 h-10 rounded-full bg-gray-200 hover:bg-gray-300 text-gray-700 font-bold flex items-center justify-center text-xl transition">&times;</button>
+      </div>
+
+      <!-- Modal Body (Two-Column Layout) -->
+      <div class="flex-1 overflow-y-auto p-6 grid md:grid-cols-[250px_1fr] gap-6">
+        <!-- Sidebar Navigation -->
+        <div class="space-y-2 border-r border-gray-100 pr-0 md:pr-4">
+          <p class="text-xs font-bold text-gray-400 px-3 uppercase tracking-wider mb-2">패키지를 선택하세요</p>
+          <button onclick="switchProduct('home', 'premium')" id="btn-home-premium" class="w-full text-left px-4 py-3 rounded-2xl font-black text-sm transition-all bg-pink-50 text-pink-600 border border-pink-100">
+            OTT 프리미엄 초고화질 (1G) 🔥
+          </button>
+          <button onclick="switchProduct('home', 'popular')" id="btn-home-popular" class="w-full text-left px-4 py-3 rounded-2xl font-bold text-sm text-gray-600 hover:bg-gray-50 transition-all">
+            인기 No.1 안성맞춤 (500M) 🏆
+          </button>
+          <button onclick="switchProduct('home', 'economy')" id="btn-home-economy" class="w-full text-left px-4 py-3 rounded-2xl font-bold text-sm text-gray-600 hover:bg-gray-50 transition-all">
+            실속형 1인 가구 알뜰 (100M) 💼
+          </button>
+          <button onclick="switchProduct('home', 'iot')" id="btn-home-iot" class="w-full text-left px-4 py-3 rounded-2xl font-bold text-sm text-gray-600 hover:bg-gray-50 transition-all">
+            U+ 스마트홈 (안심 IoT) 🛡
+          </button>
+        </div>
+
+        <!-- Detail Content Panes -->
+        <div class="space-y-6">
+          <!-- OTT Premium Detail -->
+          <div id="pane-home-premium" class="product-pane space-y-6">
+            <div class="grid sm:grid-cols-[150px_1fr] gap-4 items-center">
+              <div class="h-36 bg-gray-50 rounded-2xl p-2 flex items-center justify-center">
+                <img src="https://placehold.co/150x150/e0f2fe/0284c7?text=1G+IPTV" alt="1G Internet" class="h-full object-contain rounded-xl" onerror="this.src='https://placehold.co/150x150?text=1G+Internet'" />
+              </div>
+              <div>
+                <span class="bg-blue-100 text-blue-800 text-xs font-black px-2.5 py-1 rounded-full">넷플릭스 + 디즈니플러스 결합</span>
+                <h4 class="text-2xl font-black mt-2 text-gray-900">U+ 스마트 기가 인터넷 (1G) + IPTV</h4>
+                <p class="text-xs text-gray-400 mt-1">대용량 게임 다운로드 · 4K 스트리밍 전문 유튜버 및 재택 근무자 추천</p>
+              </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+              <p class="text-xs font-bold text-gray-400">사은 혜택 및 특장점</p>
+              <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                <li class="text-pink-600">🎁 신규 가입 시 백화점 상품권 최대 47만원 100% 당일 지급</li>
+                <li>⚡ 기가급 최신형 와이파이 2대 무상 기본 무상 임대</li>
+                <li>📺 최신형 U+tv 차세대 셋톱박스 제공 (넷플릭스 즉시 연동)</li>
+              </ul>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-center">
+                <span class="text-xs font-bold text-gray-500">결합 할인 전 요금</span>
+                <p class="text-sm line-through text-gray-400 font-bold">월 54,900원</p>
+              </div>
+              <div class="bg-pink-50 rounded-2xl p-4 border border-pink-100 text-center">
+                <span class="text-xs font-black text-pink-600">휴대폰 참쉬운 결합 적용가</span>
+                <p class="text-xl font-black text-pink-700">월 3만원대 중반~</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Popular 500M Detail -->
+          <div id="pane-home-popular" class="product-pane hidden space-y-6">
+            <div class="grid sm:grid-cols-[150px_1fr] gap-4 items-center">
+              <div class="h-36 bg-gray-50 rounded-2xl p-2 flex items-center justify-center">
+                <img src="https://placehold.co/150x150/f0fdf4/16a34a?text=500M+IPTV" alt="500M Internet" class="h-full object-contain rounded-xl" onerror="this.src='https://placehold.co/150x150?text=500M+Internet'" />
+              </div>
+              <div>
+                <span class="bg-emerald-100 text-emerald-800 text-xs font-black px-2.5 py-1 rounded-full">가장 많은 고객님이 찾은 No.1</span>
+                <h4 class="text-2xl font-black mt-2 text-gray-900">U+ 안심 인터넷 (500M) + IPTV 베이직</h4>
+                <p class="text-xs text-gray-400 mt-1">끊김 없는 온라인 수강 및 HD 스트리밍 · 3-4인 일반 가정 전용 표준형</p>
+              </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+              <p class="text-xs font-bold text-gray-400">사은 혜택 및 특장점</p>
+              <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                <li class="text-pink-600">🎁 가입 당일 상품권 및 대형 LED TV 등 맞춤형 풍성한 결합 선물 지원</li>
+                <li>⚡ 기가 와이파이 기본 1대 지원 및 기가 커버리지 전면 케어 서비스</li>
+                <li>📺 250개 이상 실시간 채널 & U+ 아이들나라 프리미엄 교육 콘텐츠 무료</li>
+              </ul>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-center">
+                <span class="text-xs font-bold text-gray-500">결합 할인 전 요금</span>
+                <p class="text-sm line-through text-gray-400 font-bold">월 46,200원</p>
+              </div>
+              <div class="bg-pink-50 rounded-2xl p-4 border border-pink-100 text-center">
+                <span class="text-xs font-black text-pink-600">모바일 결합 설계가</span>
+                <p class="text-xl font-black text-pink-700">월 2만원대 후반~</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Economy Detail -->
+          <div id="pane-home-economy" class="product-pane hidden space-y-6">
+            <div class="grid sm:grid-cols-[150px_1fr] gap-4 items-center">
+              <div class="h-36 bg-gray-50 rounded-2xl p-2 flex items-center justify-center">
+                <img src="https://placehold.co/150x150/fef2f2/dc2626?text=100M+IPTV" alt="100M Internet" class="h-full object-contain rounded-xl" onerror="this.src='https://placehold.co/150x150?text=100M+Internet'" />
+              </div>
+              <div>
+                <span class="bg-red-100 text-red-800 text-xs font-black px-2.5 py-1 rounded-full">실속 세대 맞춤</span>
+                <h4 class="text-2xl font-black mt-2 text-gray-900">U+ 스마트 광랜 (100M) + IPTV 베이직</h4>
+                <p class="text-xs text-gray-400 mt-1">간편한 웹 서핑 및 유튜브 감상 · 오피스텔/1인 가구 최적의 알뜰 지출 플랜</p>
+              </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+              <p class="text-xs font-bold text-gray-400">사은 혜택 및 특장점</p>
+              <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                <li class="text-pink-600">🎁 알뜰 요금제 가입시에도 푸짐한 소정의 상품권 지급</li>
+                <li>⚡ 안정적인 광케이블 망 완벽 정밀 시공</li>
+                <li>📺 가성비 최고의 실속 주요 핵심 인기 예능/뉴스 채널 패키지 제공</li>
+              </ul>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-center">
+                <span class="text-xs font-bold text-gray-500">결합 할인 전 요금</span>
+                <p class="text-sm line-through text-gray-400 font-bold">월 38,500원</p>
+              </div>
+              <div class="bg-pink-50 rounded-2xl p-4 border border-pink-100 text-center">
+                <span class="text-xs font-black text-pink-600">가성비 결합 최적가</span>
+                <p class="text-xl font-black text-pink-700">월 1.9만원대~</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- SmartHome IoT Detail -->
+          <div id="pane-home-iot" class="product-pane hidden space-y-6">
+            <div class="grid sm:grid-cols-[150px_1fr] gap-4 items-center">
+              <div class="h-36 bg-gray-50 rounded-2xl p-2 flex items-center justify-center">
+                <img src="https://placehold.co/150x150/fff7ed/ea580c?text=Smart+Home" alt="Smart Home IoT" class="h-full object-contain rounded-xl" onerror="this.src='https://placehold.co/150x150?text=IoT'" />
+              </div>
+              <div>
+                <span class="bg-orange-100 text-orange-800 text-xs font-black px-2.5 py-1 rounded-full">안심 홈 패키지</span>
+                <h4 class="text-2xl font-black mt-2 text-gray-900">U+ 스마트홈 안심 요금제 (IoT)</h4>
+                <p class="text-xs text-gray-400 mt-1">반려동물 실시간 원격 모니터링 펫케어 · 외부 침입 즉시 폰 알림 스마트 도어락 센서</p>
+              </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+              <p class="text-xs font-bold text-gray-400">사은 혜택 및 특장점</p>
+              <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-gray-700 font-semibold">
+                <li class="text-pink-600">🎁 반려가족 / 1인 안심 가구 결합 시 사은 가입 혜택 특별 지급</li>
+                <li>⚡ 홈 전용 고화질 홈 CCTV 맘카 무상 임대 및 전용 앱 평생 제공</li>
+                <li>📺 가스밸브 잠금장치 / 비상 도어센서 패키지 무상 설치 서비스 지원</li>
+              </ul>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-center">
+                <span class="text-xs font-bold text-gray-500">인터넷 동시 가입 할인 전</span>
+                <p class="text-sm line-through text-gray-400 font-bold">월 19,800원</p>
+              </div>
+              <div class="bg-emerald-50 rounded-2xl p-4 border border-emerald-100 text-center">
+                <span class="text-xs font-black text-emerald-600">인터넷 번들 가입가</span>
+                <p class="text-xl font-black text-emerald-700">월 9,900원 추가~</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="p-6 border-t border-gray-100 bg-gray-50 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-gray-500 font-medium">※ 위 요금표는 인터넷+TV 3년 약정 기준이며 결합 구성에 따라 변동 가능합니다.</p>
+        <div class="flex gap-2 w-full sm:w-auto">
+          <a href="https://talk.naver.com/woa2upe?frm=nmb_detail" target="_blank" class="flex-1 sm:flex-none px-6 py-3 rounded-2xl text-center text-sm font-extrabold bg-[#03C75A] text-white shadow-sm hover:brightness-105 transition">톡톡으로 사은품 문의</a>
+          <a href="tel:010-8080-9534" class="flex-1 sm:flex-none px-6 py-3 rounded-2xl text-center text-sm font-extrabold text-white shadow-premium hover:brightness-105 transition" style="background: var(--uplus);">전화로 실시간 예약</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Dynamic Brand Value Detail Modal (Newly added) -->
+  <div id="valueDetailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-all duration-300">
+    <div class="bg-white rounded-[2.5rem] shadow-2xl max-w-lg w-full overflow-hidden transform scale-95 opacity-0 transition-all duration-300" id="valueDetailModalContainer">
+      <div class="p-8">
+        <!-- Close Button -->
+        <div class="flex justify-end">
+          <button onclick="closeValueDetail()" class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center font-black text-lg transition">&times;</button>
+        </div>
+
+        <!-- Dynamic Icon Container -->
+        <div class="flex justify-center mb-6" id="valueDetailIcon">
+          <!-- SVG injected here dynamically -->
+        </div>
+
+        <!-- Dynamic Heading -->
+        <h3 class="text-2xl font-black text-gray-900 text-center tracking-tight" id="valueDetailTitle">제목</h3>
+        
+        <!-- Dynamic Content Body -->
+        <div class="mt-4 text-sm text-gray-500 leading-relaxed space-y-4" id="valueDetailBody">
+          <!-- Text and interactive widgets injected here dynamically -->
+        </div>
+
+        <!-- Call Action Footer in Modal -->
+        <div class="mt-8 grid grid-cols-2 gap-3">
+          <button onclick="closeValueDetail()" class="bg-gray-100 text-gray-700 font-bold py-3.5 rounded-2xl text-sm hover:bg-gray-200 transition">닫기</button>
+          <a href="tel:010-8080-9534" class="text-white font-extrabold py-3.5 rounded-2xl text-center text-sm shadow-premium hover:brightness-105 transition flex items-center justify-center gap-1.5" style="background-color: var(--uplus);">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            즉시 전화상담
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Open product modal
+    function openProductModal(type) {
+      const modal = document.getElementById(type + 'Modal');
+      const container = document.getElementById(type + 'ModalContainer');
+      
+      // Show modal
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      
+      // Delay animation classes for smoother transition
+      setTimeout(() => {
+        container.classList.remove('scale-95', 'opacity-0');
+        container.classList.add('scale-100', 'opacity-100');
+      }, 10);
+      
+      // Prevent body scrolling
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Close product modal
+    function closeProductModal(type) {
+      const modal = document.getElementById(type + 'Modal');
+      const container = document.getElementById(type + 'ModalContainer');
+      
+      // Reverse animations
+      container.classList.remove('scale-100', 'opacity-100');
+      container.classList.add('scale-95', 'opacity-0');
+      
+      setTimeout(() => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }, 300);
+      
+      // Restore body scrolling
+      document.body.style.overflow = '';
+    }
+
+    // Switch active product inside modal
+    function switchProduct(modalType, productId) {
+      // 1. Hide all panes of this type
+      const panes = document.querySelectorAll('#' + modalType + 'Modal .product-pane');
+      panes.forEach(pane => {
+        pane.classList.add('hidden');
+      });
+      
+      // 2. Show target pane
+      document.getElementById('pane-' + modalType + '-' + productId).classList.remove('hidden');
+      
+      // 3. Update active sidebar button styles
+      const buttons = document.querySelectorAll('#' + modalType + 'Modal button[id^="btn-"]');
+      buttons.forEach(btn => {
+        btn.className = "w-full text-left px-4 py-3 rounded-2xl font-bold text-sm text-gray-600 hover:bg-gray-50 transition-all";
+      });
+      
+      // Highlight selected button
+      const activeBtn = document.getElementById('btn-' + modalType + '-' + productId);
+      activeBtn.className = "w-full text-left px-4 py-3 rounded-2xl font-black text-sm transition-all bg-pink-50 text-pink-600 border border-pink-100";
+    }
+
+    // Interactive Brand Value Detail Loader
+    function openValueDetail(valueId) {
+      const modal = document.getElementById('valueDetailModal');
+      const container = document.getElementById('valueDetailModalContainer');
+      
+      const titleElem = document.getElementById('valueDetailTitle');
+      const iconElem = document.getElementById('valueDetailIcon');
+      const bodyElem = document.getElementById('valueDetailBody');
+
+      if (valueId === 'speed') {
+        titleElem.innerText = "대기 제로 프리패스 시스템";
+        iconElem.innerHTML = `
+          <div class="w-20 h-20 rounded-3xl bg-gradient-to-tr from-pink-500 to-rose-400 text-white flex items-center justify-center shadow-lg shadow-pink-500/30">
+            <svg class="w-10 h-10 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 2.5h-2M12 2.5v3M13 10l-4 6h3v4l4-6h-3v-4z" />
+            </svg>
+          </div>
+        `;
+        bodyElem.innerHTML = `
+          <p class="font-medium text-gray-600">방문 전 상담 전용 예약 채널을 활용하시면, 서류 사전 작성 및 단말기 기기 선배정이 전산상 완료되어 고객님 내방 시 불필요한 번호표 대기와 설명 단계를 완전히 건너뜁니다.</p>
+          <div class="mt-4 bg-gray-50 p-4 rounded-2xl border border-gray-100">
+            <p class="text-xs font-extrabold text-pink-600 uppercase tracking-widest mb-2.5">⏳ 소요 시간 즉각 비교</p>
+            <div class="space-y-2">
+              <div>
+                <div class="flex justify-between text-xs text-gray-400 font-bold mb-1"><span>일반 매장 내방 (신청서 작성, 전산 대기)</span> <span>약 40분</span></div>
+                <div class="w-full bg-gray-200 h-2 rounded-full overflow-hidden"><div class="bg-gray-400 h-full rounded-full w-[80%]"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs text-pink-600 font-bold mb-1"><span>강북점 방문전 상담 (즉시 서명, 수령)</span> <span>단 5분</span></div>
+                <div class="w-full bg-pink-100 h-2 rounded-full overflow-hidden"><div class="bg-pink-500 h-full rounded-full w-[10%]"></div></div>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (valueId === 'benefit') {
+        titleElem.innerText = "1:1 숨은 통신 요금 절감 플래닝";
+        iconElem.innerHTML = `
+          <div class="w-20 h-20 rounded-3xl bg-gradient-to-tr from-amber-500 to-yellow-400 text-white flex items-center justify-center shadow-lg shadow-amber-500/30">
+            <svg class="w-10 h-10 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+        `;
+        bodyElem.innerHTML = `
+          <p class="font-medium text-gray-600">단순 기기 개통 요금 수동 산정은 지양합니다. 고객님의 실제 사용 데이터량(3개월 평균), 가족 구성원 결합 현황, 결합 인터넷 제휴 할인, 카드 더블 혜택을 낱낱이 파헤쳐 한 푼의 요금 낭비도 없애드립니다.</p>
+          <div class="mt-4 bg-gray-50 p-4 rounded-2xl border border-gray-100 space-y-1.5 text-xs text-gray-700 font-bold">
+            <div class="flex justify-between text-emerald-600"><span>✔ 참 쉬운 가족 결합 할인 분석</span> <span>최대 반영</span></div>
+            <div class="flex justify-between"><span>✔ 제휴 할인 전용 더블 카드 연계</span> <span>월 최대 2.5만원 추가 세이브</span></div>
+            <div class="flex justify-between"><span>✔ 불필요 요금제 과납입 전면 제거</span> <span>맞춤형 요금 컨설팅</span></div>
+          </div>
+        `;
+      } else if (valueId === 'care') {
+        titleElem.innerText = "단골 케어 & 안심 평생 보증";
+        iconElem.innerHTML = `
+          <div class="w-20 h-20 rounded-3xl bg-gradient-to-tr from-sky-500 to-indigo-400 text-white flex items-center justify-center shadow-lg shadow-sky-500/30">
+            <svg class="w-10 h-10 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+          </div>
+        `;
+        bodyElem.innerHTML = `
+          <p class="font-medium text-gray-600">기계 판매 후 전산을 닫고 단절되는 기존 판매점 영업 방식을 혐오합니다. 약정 만료 안내와 최적 결합 시점 추천 알림은 물론 단골 등록 시 언제든 매장 방문만 하셔도 액정 보호 필름 무상 부착 서비스를 평생 책임집니다.</p>
+          <div class="mt-4 bg-pink-50 p-4 rounded-2xl border border-pink-100 text-xs text-pink-700 font-extrabold leading-relaxed">
+            📢 단골 등록 후 방문 시: 최고급 전면 실리콘 강화 액정 보호필름 및 케이스 연 3회 이상 무상 평생 지원 프로그램 가동!
+          </div>
+        `;
+      }
+
+      // Show Value modal with animation
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      
+      setTimeout(() => {
+        container.classList.remove('scale-95', 'opacity-0');
+        container.classList.add('scale-100', 'opacity-100');
+      }, 10);
+
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeValueDetail() {
+      const modal = document.getElementById('valueDetailModal');
+      const container = document.getElementById('valueDetailModalContainer');
+      
+      container.classList.remove('scale-100', 'opacity-100');
+      container.classList.add('scale-95', 'opacity-0');
+      
+      setTimeout(() => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }, 300);
+      
+      document.body.style.overflow = '';
+    }
+
+    // Interactive Step Roadmap Controller (Newly added)
+    function selectJourneyStep(stepNumber) {
+      // 1. Hide all journey panels
+      const panels = document.querySelectorAll('.journey-panel');
+      panels.forEach(panel => {
+        panel.classList.add('hidden');
+      });
+
+      // 2. Show selected journey panel
+      document.getElementById('jContent-' + stepNumber).classList.remove('hidden');
+
+      // 3. Reset all step selectors styles
+      for (let i = 1; i <= 4; i++) {
+        const stepCard = document.getElementById('jStep-' + i);
+        stepCard.className = "cursor-pointer relative z-10 p-5 rounded-[2rem] bg-white/75 border-2 border-gray-100 shadow-sm transition-all duration-300 hover:scale-[1.03] hover:shadow-lg flex flex-col items-center text-center";
+      }
+
+      // 4. Set selected step as active (glow style)
+      const targetStep = document.getElementById('jStep-' + stepNumber);
+      targetStep.className = "step-active cursor-pointer relative z-10 p-5 rounded-[2rem] bg-white border-2 border-[#e6007e] shadow-lg transition-all duration-300 hover:scale-[1.03] flex flex-col items-center text-center";
+    }
+
+    // Close modals when clicking outside modal box
+    window.addEventListener('click', function(e) {
+      const mobileModal = document.getElementById('mobileModal');
+      const homeModal = document.getElementById('homeModal');
+      const valueModal = document.getElementById('valueDetailModal');
+      
+      if (e.target === mobileModal) {
+        closeProductModal('mobile');
+      }
+      if (e.target === homeModal) {
+        closeProductModal('home');
+      }
+      if (e.target === valueModal) {
+        closeValueDetail();
+      }
+    });
+  </script>
+</body>
+</html>
